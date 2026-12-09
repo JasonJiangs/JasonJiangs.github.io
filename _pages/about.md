@@ -18,19 +18,22 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 🗨 About Me
-Hi! I'm Shiyu Jiang, a PhD student in Computer Science at the University of Florida. I work with
-[Prof. Yanjun Li](https://pharmacy.ufl.edu/profile/li-yanjun/) and [Prof. Matthew Disney](https://wertheim.scripps.ufl.edu/profile/disney-matthew/#page)
-in the [Department of Medicinal Chemistry](https://mc.pharmacy.ufl.edu/) and the [RNA Genomic Medicine Center](https://rna.scripps.ufl.edu/).
+Hi! I'm Shiyu Jiang, a PhD student in Computer Science at the University of Florida, conducting research in the
+[Department of Medicinal Chemistry](https://mc.pharmacy.ufl.edu/) and the [UF RNA Genomic Medicine Center](https://rna.scripps.ufl.edu/) in the [UF Scripps Institute](https://wertheim.scripps.ufl.edu/).
+I am advised by [Prof. Yanjun Li](https://pharmacy.ufl.edu/profile/li-yanjun/) and work closely with
+[Prof. Matthew D. Disney](https://wertheim.scripps.ufl.edu/profile/disney-matthew/#page) and [Prof. Chenglong Li](https://pharmacy.ufl.edu/profile/li-chenglong/).
 My research lies at the intersection of AI and biology, where I design and apply predictive and generative approaches to accelerate research
 in synthetic biology, drug discovery, and molecular interactions. Specifically, I focus on the following areas: <br>
 
 - <button type="button" class="ra-trigger" data-ra-target="ra-modal-drug" aria-haspopup="dialog">AI-driven drug discovery<span class="ra-trigger__count">3 papers</span></button>: generative modeling and representation learning for molecular prediction, sequence design, and optimization; drug-induced cellular phenotype prediction; and structural data resources for ligand recognition.
-- <button type="button" class="ra-trigger" data-ra-target="ra-modal-lm" aria-haspopup="dialog">Foundation models for life sciences<span class="ra-trigger__count">8 papers</span></button>: single-cell foundation models and language models for protein and nucleic acid sequences, spanning model development, evaluation, and applications.
-- <button type="button" class="ra-trigger" data-ra-target="ra-modal-exp" aria-haspopup="dialog">Experiment-driven protein and cellular engineering<span class="ra-trigger__count">7 papers</span></button>: building the computational pipeline of wet-lab driven experiments, from sequence–activity landscape modeling to variant prioritization for enzyme and Cas nuclease evolution.
-- Agentic systems, memory, and continual learning: parametric and non-parametric memory, reinforcement learning, and agentic systems for scientific discovery.
+- <button type="button" class="ra-trigger" data-ra-target="ra-modal-lm" aria-haspopup="dialog">Foundation models for life sciences<span class="ra-trigger__count">9 papers</span></button>: single-cell foundation models and language models for protein and nucleic acid sequences, spanning model development, evaluation, and applications.
+- <button type="button" class="ra-trigger" data-ra-target="ra-modal-exp" aria-haspopup="dialog">Computation-guided protein and cell engineering<span class="ra-trigger__count">7 papers</span></button>: sequence–activity modeling and variant prioritization for directed evolution of enzymes and Cas nucleases.
+- Scientific agents and LLMs for biology: expert-level benchmarks for scientific agents; self-improving drug discovery agents built on memory and continual learning; and open-source LLMs that understand multimodal biological data.
 
 Before starting my PhD, I was very fortunate to work with and learn from really brilliant, inspiring mentors and collaborators 
 across these fields, you can find them in the experience panel. 
+
+Feel free to reach out if you'd like to chat about research or potential collaborations!
 
 <div class="ra-modal" id="ra-modal-drug" role="dialog" aria-modal="true" aria-labelledby="ra-modal-drug-title">
   <div class="ra-modal__backdrop" data-ra-close></div>
@@ -39,7 +42,7 @@ across these fields, you can find them in the experience panel.
     <h3 class="ra-modal__title" id="ra-modal-drug-title">AI-driven drug discovery</h3>
     <p class="ra-modal__note">Related work, most recent first.</p>
     <ul class="ra-reflist">
-      <li><strong>Jiang, S.</strong>&#8224;, Taghavi, A.&#8224;, Wang, T., Sung, K., Meyer, S. M., Springer, N. A., Wei, J., Childs-Disney, J. L., Li, C., Disney, M. D.&#42;, &amp; Li, Y.&#42; (2026). Small molecule approach to RNA targeting binder discovery (SMARTBind) using deep learning without structural input. <em>bioRxiv</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/">https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/</a></li>
+      <li><strong>Jiang, S.</strong>&#8224;, Taghavi, A.&#8224;, Wang, T., Sung, K., Meyer, S. M., Springer, N. A., Wei, J., Childs-Disney, J. L., Li, C., Disney, M. D.&#42;, &amp; Li, Y.&#42; (2026). Small molecule approach to RNA targeting binder discovery (SMARTBind) using deep learning without structural input. <em>Nature Communications</em> (accepted in principle). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/">https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/</a></li>
       <li><strong>Jiang, S.</strong>, Wei, J., Taghavi, A., Seabra, G., Childs-Disney, J. L., Li, C., Disney, M. D., &amp; Li, Y.&#42; (2026). SMARTFlexDB: A paired apo&#8211;holo RNA structure database and analysis platform for RNA conformational flexibility and small-molecule recognition. <em>Nucleic Acids Research</em>. <a href="https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1029/9001949">https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1029/9001949</a></li>
       <li>Zheng, X., <strong>Jiang, S.</strong>, Seabra, G., Li, C., &amp; Li, Y.&#42; (2026). Apo2Mol: 3D molecule generation via dynamic pocket-aware diffusion models. <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>. <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37138">https://ojs.aaai.org/index.php/AAAI/article/view/37138</a></li>
     </ul>
@@ -54,6 +57,7 @@ across these fields, you can find them in the experience panel.
     <h3 class="ra-modal__title" id="ra-modal-lm-title">Foundation models for life sciences</h3>
     <p class="ra-modal__note">Related work, most recent first.</p>
     <ul class="ra-reflist">
+      <li>Zhang, J.&#8224;, <strong>Jiang, S.</strong>&#8224;, Xu, X., Ding, J., Wang, H., Guizani, M., Karray, F., Song, L., Li, C., Weller, A., Li, Y.&#42;, &amp; Hu, L.&#42; (2026). RiboLoop: A parameter-efficient and interpretable RNA foundation model [Preprint]. <em>arXiv</em>. <a href="https://arxiv.org/abs/2612.12434">https://arxiv.org/abs/2612.12434</a></li>
       <li><strong>Jiang, S.</strong>&#8224;, Fang, Z.&#8224;, Zhang, Y., Zhang, X., Kalfon, J., Wang, W., Fu, X., Patel, A., Rizvi, S., Lu, Y. R., He, S., Wang, Y., Ying, K., Pao-Huang, P., Lu, Y., Xu, W., Wang, M., Miao, Z., Lin, J., Ding, Jimmy, Wang, Z. J., Ouyang, W., Chen, T., Yu, G., Li, M., Ma, J., Wang, F., Xie, Y., Tang, J., Rabadan, R., van Dijk, D., Xie, P., He, P., Fox, E. B., Song, L., Theis, F. J., Xing, E., Theodoris, C. V.&#42;, Qiu, X.&#42;, &amp; Ding, Jiayuan&#42; (2026). The landscape of single-cell foundation models: Design principles, applications, and open challenges [Preprint]. <a href="https://github.com/OmicsML/awesome-foundation-model-single-cell-papers">https://github.com/OmicsML/awesome-foundation-model-single-cell-papers</a></li>
       <li>Ding, J.&#8224;, Lin, J.&#8224;, Miao, Z.&#8224;, Mechtel, N.&#8224;, <strong>Jiang, S.</strong>, Wang, Y., Fang, Z., Martin-Rufino, J. D., Weng, C., Saunders, R., Xu, W., Weissman, J. S., Li, M.&#42;, Tang, J.&#42;, Ouyang, W.&#42;, Lu, Y. R.&#42;, &amp; Qiu, X.&#42; (2026). Predictive single cell foundation model for gene regulation and aging with privacy-preserving tabular learning [Preprint]. <em>arXiv</em>. <a href="https://arxiv.org/abs/2607.19400">https://arxiv.org/abs/2607.19400</a></li>
       <li>Zhou, X.&#8224;, Han, C.&#8224;, Zhang, Y.&#8224;, Du, H.&#8224;, Tian, J.&#8224;, Su, J.&#8225;, Liu, R.&#8225;, Zhuang, K.&#8225;, <strong>Jiang, S.</strong>&#8225;, Gitter, A., . . ., Zhao, Z., Liu, Y.&#42;, Lu, H.&#42;, &amp; Yuan, F.&#42; (2026). Decoding the molecular language of proteins with Evolla [Preprint]. <em>bioRxiv</em>. <a href="https://www.biorxiv.org/content/10.1101/2025.01.05.630192v4.full.pdf">https://doi.org/10.1101/2025.01.05.630192</a></li>
@@ -71,7 +75,7 @@ across these fields, you can find them in the experience panel.
   <div class="ra-modal__backdrop" data-ra-close></div>
   <div class="ra-modal__panel">
     <button type="button" class="ra-modal__close" data-ra-close aria-label="Close">&times;</button>
-    <h3 class="ra-modal__title" id="ra-modal-exp-title">Experiment-driven protein and cellular engineering</h3>
+    <h3 class="ra-modal__title" id="ra-modal-exp-title">Computation-guided protein and cell engineering</h3>
     <p class="ra-modal__note">Related work, most recent first.</p>
     <ul class="ra-reflist">
       <li>Cheng, L.&#8224;, Zheng, X.&#8224;, Ding, H.&#8224;, <strong>Jiang, S.</strong>, Hu, Y., Wang, C., Li, C.-L., Tian, Z., Leeuwon, R. J., Rui, J., Ye, H., Yuan, T., Liu, Y., Yang, K., Zhou, B., Huang, X.&#42;, &amp; Xiao, H.&#42; (2026). Sequence Display generates large-scale sequence&#8211;activity datasets for reprogramming SlugCas9 toward difficult-to-access PAMs. <em>Nature Communications</em>. <a href="https://www.nature.com/articles/s41467-026-79035-1">https://www.nature.com/articles/s41467-026-79035-1</a></li>
@@ -135,6 +139,8 @@ across these fields, you can find them in the experience panel.
 - *2018 - 2022*, Bachelor of Science, Computer Science. Wenzhou-Kean University. *Wenzhou, China*
 
 # 📰 News
+- *2026.12*: One co-first authored paper "RiboLoop: A parameter-efficient and interpretable RNA foundation model" is released on ***[arXiv](https://arxiv.org/abs/2612.12434)***. Check out our [website](https://pa-interp.github.io/riboloop).
+- *2026.11*: One first-authored paper "Small Molecule Approach to RNA Targeting Binder Discovery (SMARTBind) Using Deep Learning Without Structural Input" is accepted in principle by ***Nature Communications***!
 - *2026.10*: One co-authored paper "Sequence Display generates large-scale sequence-activity datasets for reprogramming SlugCas9 toward difficult-to-access PAMs" is on ***[Nature Communications](https://www.nature.com/articles/s41467-026-79035-1)***!
 - *2026.09*: One first authored paper "SMARTFlexDB: a paired apo-holo RNA structure database and analysis platform for RNA conformational flexibility and small-molecule recognition" is accepted by ***[Nucleic Acids Research](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1029/9001949)***! Check out our [website](https://aidd.rc.ufl.edu/app/smartflexdb/).
 - *2026.08*: One first authored paper "The landscape of single-cell foundation models: design principles, applications, and open challenges" is released as a ***[preprint](https://www.preprints.org/manuscript/202608.1166)***.
@@ -192,16 +198,17 @@ function toggleAllPublications() {
 <summary><span style="font-size: 1.3em; font-weight: bold; !important">In preprint &amp; Under review</span></summary>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv</div><img src='images/smartbind.png' alt="sym" width="75%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv</div><img src='images/riboloop.png' alt="sym" width="75%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Small Molecule Approach to RNA Targeting Binder Discovery (SMARTBind) Using Deep Learning Without Structural Input](https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/)
+[RiboLoop: A parameter-efficient and interpretable RNA foundation model](https://arxiv.org/abs/2612.12434)
 
-**Shiyu Jiang** †, Amirhossein Taghavi †, Tenghui Wang, Kisu Sung, Samantha M. Meyer, Noah A. Springer, Jinhang Wei, Jessica L. Childs-Disney, Chenglong Li, Matthew D. Disney &#42;, Yanjun Li &#42;. *bioRxiv*, 2026. (Under Review at ***Nature Portfolio***)
+Jiahao Zhang †, **Shiyu Jiang** †, Xinyue Xu, Jiayuan Ding, Hao Wang, Mohsen Guizani, Fakhreddine (Fakhri) Karray, Le Song, Chenglong Li, Adrian Weller, Yanjun Li &#42;, Lijie Hu &#42;. *arXiv*, 2026.
 
 <div class="paper-link-buttons">
-  <a class="star-badge" href="https://github.com/AIDD-LiLab/SMARTBind"><img src="https://img.shields.io/github/stars/AIDD-LiLab/SMARTBind?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
-  <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:qxL8FJ1GzNcC">Citations</span>
+  <a href="https://pa-interp.github.io/riboloop">Project page</a>
+  <a class="star-badge" href="https://github.com/mbzuai-pai/RiboLoop"><img src="https://img.shields.io/github/stars/mbzuai-pai/RiboLoop?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
+  <a href="https://huggingface.co/mbzuai-pai-lab">Models</a>
 </div>
 </div>
 </div>
@@ -212,10 +219,11 @@ function toggleAllPublications() {
 
 [The landscape of single-cell foundation models: design principles, applications, and open challenges](https://www.preprints.org/manuscript/202608.1166)
 
-**Shiyu Jiang** †, Zhaoyu Fang †, Yujie Zhang, Xuting Zhang, Jérémie Kalfon, Weixu Wang, Xi Fu, Aakash Patel, Syed Rizvi, Yuancheng Ryan Lu, Siyu He, Yixin Wang, Kejun Ying, Peter Pao-Huang, Yifan Lu, Weize Xu, Mengchen Wang, Ziyang Miao, Jianhui Lin, Jimmy Ding, Zitong Jerry Wang, Wei Ouyang, Tianlong Chen, Guoxian Yu, Min Li, Jiayi Ma, Fei Wang, Yuying Xie, Jiliang Tang, Raul Rabadan, David van Dijk, Pengtao Xie, Peng He, Emily B. Fox, Le Song, Fabian J. Theis, Eric Xing, Christina V. Theodoris &#42;, Xiaojie Qiu &#42;, Jiayuan Ding &#42;. Preprint, 2026. (Under review)
+**Shiyu Jiang** †, Zhaoyu Fang †, Yujie Zhang, Xuting Zhang, Jérémie Kalfon, Weixu Wang, Xi Fu, Aakash Patel, Syed Rizvi, Yuancheng Ryan Lu, Siyu He, Yixin Wang, Kejun Ying, Peter Pao-Huang, Yifan Lu, Weize Xu, Mengchen Wang, Ziyang Miao, Jianhui Lin, Jimmy Ding, Zitong Jerry Wang, Wei Ouyang, Tianlong Chen, Guoxian Yu, Min Li, Jiayi Ma, Fei Wang, Yuying Xie, Jiliang Tang, Raul Rabadan, David van Dijk, Pengtao Xie, Peng He, Emily B. Fox, Le Song, Fabian J. Theis, Eric Xing, Christina V. Theodoris &#42;, Xiaojie Qiu &#42;, Jiayuan Ding &#42;. Preprint, 2026. (Under Review at ***Cell***)
 
 <div class="paper-link-buttons">
   <a class="star-badge" href="https://github.com/OmicsML/awesome-foundation-model-single-cell-papers"><img src="https://img.shields.io/github/stars/OmicsML/awesome-foundation-model-single-cell-papers?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
+  <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:ns9cj8rnVeAC">Citations</span>
 </div>
 </div>
 </div>
@@ -242,7 +250,7 @@ Jiayuan Ding †, Jianhui Lin †, Ziyang Miao †, Nils Mechtel †, **Shiyu Ji
 
 [Decoding the Molecular Language of Proteins with Evolla](https://www.biorxiv.org/content/10.1101/2025.01.05.630192v4.full.pdf)
 
-Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †, Jin Su ‡, Renju Liu ‡, Kai Zhuang ‡, **Shiyu Jiang** ‡, Anthony Gitter, ..., Zongze Zhao, Yang Liu &#42;, Hongyuan Lu &#42;, Fajie Yuan &#42;. *bioRxiv*, 2026. (Under Review at ***Nature Portfolio***)
+Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †, Jin Su ‡, Renju Liu ‡, Kai Zhuang ‡, **Shiyu Jiang** ‡, Anthony Gitter, ..., Zongze Zhao, Yang Liu &#42;, Hongyuan Lu &#42;, Fajie Yuan &#42;. *bioRxiv*, 2026. (Under Review)
 
 <div class="paper-link-buttons">
   <a class="star-badge" href="https://github.com/westlake-repl/Evolla"><img src="https://img.shields.io/github/stars/westlake-repl/Evolla?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
@@ -257,6 +265,21 @@ Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †
 <summary><span style="font-size: 1.3em; font-weight: bold; !important">2026</span></summary>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nature Communications</div><img src='images/smartbind.png' alt="sym" width="75%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Small Molecule Approach to RNA Targeting Binder Discovery (SMARTBind) Using Deep Learning Without Structural Input](https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/)
+
+**Shiyu Jiang** †, Amirhossein Taghavi †, Tenghui Wang, Kisu Sung, Samantha M. Meyer, Noah A. Springer, Jinhang Wei, Jessica L. Childs-Disney, Chenglong Li, Matthew D. Disney &#42;, Yanjun Li &#42;. *Nature Communications*, 2026. (Accepted in principle)
+
+<div class="paper-link-buttons">
+  <a class="star-badge" href="https://github.com/AIDD-LiLab/SMARTBind"><img src="https://img.shields.io/github/stars/AIDD-LiLab/SMARTBind?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
+  <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:qxL8FJ1GzNcC">Citations</span>
+</div>
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Nucleic Acids Research</div><img src='images/smartflexdb.png' alt="sym" width="75%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -266,6 +289,7 @@ Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †
 
 <div class="paper-link-buttons">
   <a href="https://aidd.rc.ufl.edu/app/smartflexdb/">Web server</a>
+  <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:YFjsv_pBGBYC">Citations</span>
 </div>
 </div>
 </div>
@@ -278,6 +302,9 @@ Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †
 
 Linqi Cheng †, Xinzhe Zheng †, Haoxue Ding †, **Shiyu Jiang**, Yu Hu, Chenhang Wang, Chen-Long Li, Zuotong Tian, Rain Jay Leeuwon, Jinyan Rui, Haoxin Ye, Teng Yuan, Yijie Liu, Kaiqiang Yang, Boyang Zhou, Xiongyi Huang &#42;, Han Xiao &#42;. *Nature Communications*, 2026.
 
+<div class="paper-link-buttons">
+  <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:GnPB-g6toBAC">Citations</span>
+</div>
 </div>
 </div>
 
