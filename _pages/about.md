@@ -25,7 +25,7 @@ I am advised by [Prof. Yanjun Li](https://pharmacy.ufl.edu/profile/li-yanjun/) a
 My research lies at the intersection of AI and biology, where I design and apply predictive and generative approaches to accelerate research
 in synthetic biology, drug discovery, and molecular interactions. Specifically, I focus on the following areas: <br>
 
-- <button type="button" class="ra-trigger" data-ra-target="ra-modal-drug" aria-haspopup="dialog">AI-driven drug discovery<span class="ra-trigger__count">3 papers</span></button>: generative modeling and representation learning for molecular prediction, sequence design, and optimization; drug-induced cellular phenotype prediction; and structural data resources for ligand recognition.
+- <button type="button" class="ra-trigger" data-ra-target="ra-modal-drug" aria-haspopup="dialog">AI-driven drug discovery<span class="ra-trigger__count">4 papers</span></button>: generative modeling and representation learning for molecular prediction, sequence design, and optimization; drug-induced cellular phenotype prediction; and structural data resources for ligand recognition.
 - <button type="button" class="ra-trigger" data-ra-target="ra-modal-lm" aria-haspopup="dialog">Foundation models for life sciences<span class="ra-trigger__count">9 papers</span></button>: single-cell foundation models and language models for protein and nucleic acid sequences, spanning model development, evaluation, and applications.
 - <button type="button" class="ra-trigger" data-ra-target="ra-modal-exp" aria-haspopup="dialog">Computation-guided protein and cell engineering<span class="ra-trigger__count">7 papers</span></button>: sequence–activity modeling and variant prioritization for directed evolution of enzymes and Cas nucleases.
 - Scientific agents and LLMs for biology: expert-level benchmarks for scientific agents; self-improving drug discovery agents built on memory and continual learning; and open-source LLMs that understand multimodal biological data.
@@ -42,6 +42,7 @@ Feel free to reach out if you'd like to chat about research or potential collabo
     <h3 class="ra-modal__title" id="ra-modal-drug-title">AI-driven drug discovery</h3>
     <p class="ra-modal__note">Related work, most recent first.</p>
     <ul class="ra-reflist">
+      <li>Zheng, X.&#8224;, Zhou, Z.&#8224;, <strong>Jiang, S.</strong>, Li, K., Qiu, P., Cheng, L., Wei, J., Mu, Y., Seabra, G., Li, C., Bian, Y., &amp; Li, Y.&#42; (2027). Beyond the rigid pocket: Protein flexibility-informed ligand generation for structure-based drug design. <em>International Conference on Learning Representations</em>. <a href="https://openreview.net/forum?id=1cR9KNtNeJ">https://openreview.net/forum?id=1cR9KNtNeJ</a></li>
       <li><strong>Jiang, S.</strong>&#8224;, Taghavi, A.&#8224;, Wang, T., Sung, K., Meyer, S. M., Springer, N. A., Wei, J., Childs-Disney, J. L., Li, C., Disney, M. D.&#42;, &amp; Li, Y.&#42; (2026). Small molecule approach to RNA targeting binder discovery (SMARTBind) using deep learning without structural input. <em>Nature Communications</em> (accepted in principle). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/">https://pmc.ncbi.nlm.nih.gov/articles/PMC12485756/</a></li>
       <li><strong>Jiang, S.</strong>, Wei, J., Taghavi, A., Seabra, G., Childs-Disney, J. L., Li, C., Disney, M. D., &amp; Li, Y.&#42; (2026). SMARTFlexDB: A paired apo&#8211;holo RNA structure database and analysis platform for RNA conformational flexibility and small-molecule recognition. <em>Nucleic Acids Research</em>. <a href="https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1029/9001949">https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1029/9001949</a></li>
       <li>Zheng, X., <strong>Jiang, S.</strong>, Seabra, G., Li, C., &amp; Li, Y.&#42; (2026). Apo2Mol: 3D molecule generation via dynamic pocket-aware diffusion models. <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>. <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37138">https://ojs.aaai.org/index.php/AAAI/article/view/37138</a></li>
@@ -139,6 +140,7 @@ Feel free to reach out if you'd like to chat about research or potential collabo
 - *2018 - 2022*, Bachelor of Science, Computer Science. Wenzhou-Kean University. *Wenzhou, China*
 
 # 📰 News
+- *2026.12*: One co-authored paper "Beyond the Rigid Pocket: Protein Flexibility-informed Ligand Generation for Structure-Based Drug Design" is accepted by ***[ICLR 2027](https://openreview.net/forum?id=1cR9KNtNeJ)***!
 - *2026.12*: One co-first authored paper "RiboLoop: A parameter-efficient and interpretable RNA foundation model" is released on ***[arXiv](https://arxiv.org/abs/2612.12434)***. Check out our [website](https://pa-interp.github.io/riboloop).
 - *2026.11*: One first-authored paper "Small Molecule Approach to RNA Targeting Binder Discovery (SMARTBind) Using Deep Learning Without Structural Input" is accepted in principle by ***Nature Communications***!
 - *2026.10*: One co-authored paper "Sequence Display generates large-scale sequence-activity datasets for reprogramming SlugCas9 toward difficult-to-access PAMs" is on ***[Nature Communications](https://www.nature.com/articles/s41467-026-79035-1)***!
@@ -256,6 +258,22 @@ Xibin Zhou †, Chenchen Han †, Yinqi Zhang †, Huan Du †, Jiayuan Tian †
   <a class="star-badge" href="https://github.com/westlake-repl/Evolla"><img src="https://img.shields.io/github/stars/westlake-repl/Evolla?style=social&amp;label=Code+Stars" alt="Code Stars" height="20" loading="lazy"></a>
   <span class="citation-button show_paper_citations" data-paper-id="TchSd_cAAAAJ:kNdYIx-mwKoC">Citations</span>
 </div>
+</div>
+</div>
+
+</details>
+
+<details open data-publications>
+<summary><span style="font-size: 1.3em; font-weight: bold; !important">2027</span></summary>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/beyond_rigid_pocket.png' alt="sym" width="75%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Beyond the Rigid Pocket: Protein Flexibility-informed Ligand Generation for Structure-Based Drug Design](https://openreview.net/forum?id=1cR9KNtNeJ)
+
+Xinzhe Zheng †, Zhiyuan Zhou †, **Shiyu Jiang**, Keyi Li, Peng Qiu, Linqi Cheng, Jinhang Wei, Yuguang Mu, Gustavo Seabra, Chenglong Li, Yatao Bian, Yanjun Li &#42;. *ICLR*, 2027.
+
 </div>
 </div>
 
